@@ -7,7 +7,7 @@ function add(a, b) {return a + b }
 
 function showAnswer(){
 
-	let a = 5;
+	let a = 9;
 	let b = 10;
 
 	let result = add(a, b);
@@ -16,6 +16,4 @@ function showAnswer(){
 
 	console.log(result);
 
-}
-
-showAnswer();
+}; showAnswer();
