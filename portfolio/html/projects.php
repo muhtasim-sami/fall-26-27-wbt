@@ -8,6 +8,15 @@
 </head>
 
 <body>
+
+
+    <nav>
+        <a href="../index.php"> Home </a>
+        <a href="./education.php" > Education </a>
+        <a href="./experience.php"> Experience </a>
+        <a href="./contactme.php"> Contact me </a>
+    </nav>
+
     <a href="https://github.com/muhtasim-sami/Market-Management-System/">
         <img src="../image/Market-Management-System-logo.png" alt="Object Oriented Programming 1" width="350"
             height="350">

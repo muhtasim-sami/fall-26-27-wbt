@@ -8,6 +8,13 @@
 </head>
 
 <body>
+    <nav>
+        <a href="../index.php"> Home </a>
+        <a href="./experience.php"> Experience </a>
+        <a href="./projects.php" > Projects </a>
+        <a href="./contactme.php"> Contact me </a>
+    </nav>
+
     <img src="../image/aiub_logo.png" alt="University Logo" width="150" height="150">
     <h2> American International University Bangladesh </h2>
     <h3> Bachelor of Science in Computer Science & Engineering </h3>

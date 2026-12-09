@@ -9,6 +9,16 @@
 <h3> </h3>
 
 <body>
+
+
+   <nav>
+        <a href="../index.php"> Home </a>
+        <a href="./education.php"> Experience </a>
+        <a href="./projects.php" > Projects </a>
+        <a href="./contactme.php"> Contact me </a>
+    </nav>
+
+
     <img src="../image/tech_secure_2_0_logo.jpg" alt="Company Logo" width="150" height="150">
     <h2> TechSecure Cyber Solutions Bangladesh Ltd. </h2>
     <h3> Junior Penetration Tester </h3>

@@ -8,6 +8,14 @@
 </head>
 
 <body>
+    
+    <nav>
+        <a href="html/education.php">Education</a>
+        <a href="html/experience.php"> Experience </a>
+        <a href="html/projects.php" > Projects </a>
+        <a href="html/contactme.php"> Contact me </a>
+    </nav>
+
     <h1> Md. Muhtasim Rahman Sami </h1>
     <h3> <strong>Junior Penetration Tester | Cybersecurity Enthusiast</strong> </h3>
     <h4> Tejgoan, Dhaka </h4>
